@@ -35,3 +35,10 @@ Thumbs.db
 
 # Elasticsearch (если будет локально)
 elasticsearch-data/
+
+# Django
+*.log
+db.sqlite3
+media/
+staticfiles/
+local_settings.py
